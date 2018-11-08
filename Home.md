@@ -1,4 +1,7 @@
-# Welcome to the assignment-2-develop-and-test-open-source-code-TreliaGT wiki!
+# wiki for the rental Vehicle System
+This is a rental vehicle system created in Java. 
+This program allows a user to use a GUI to add, remove, rent in or rent out vehicles.
+
 ## Bug
 The program using an Text file to keep the required information the vehicles needs to display in the GUI form. This text file at this time can become corrupted to fix this, you must go into the text file and remove the blank line below the text.
 
